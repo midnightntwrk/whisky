@@ -30,7 +30,7 @@ noop_proc_macro = "0.3.0"
 pallas-codec = { version = "0.33.0", features = ["num-bigint"] }
 pallas-primitives = "0.33.0"
 pallas-traverse = "0.33.0"
-cquisitor-lib = { git = "https://github.com/gilescope/cquisitor-lib", branch = "wasm-bindgen-update" }
+cquisitor-lib = { git = "https://github.com/midnightntwrk/cquisitor-lib", branch = "wasm-bindgen-update" }
 
 
 # wasm
@@ -44,7 +44,7 @@ wasm-bindgen-futures = "0.4.40"
 pallas-codec = { version = "0.33.0", features = ["num-bigint"] }
 pallas-primitives = "0.33.0"
 pallas-traverse = "0.33.0"
-cquisitor-lib = { git = "https://github.com/gilescope/cquisitor-lib", branch = "wasm-bindgen-update" }
+cquisitor-lib = { git = "https://github.com/midnightntwrk/cquisitor-lib", branch = "wasm-bindgen-update" }
 
 
 [profile.release]
