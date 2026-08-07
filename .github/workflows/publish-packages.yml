@@ -108,7 +108,7 @@ jobs:
           node-version: 20
           registry-url: https://registry.npmjs.org/
       - name: Install dependencies
-        run: npm install && cargo install wasm-pack
+        run: npm ci --ignore-scripts && cargo install wasm-pack --locked --version 0.15.0
       - run: npm run js:publish-nodejs && npm run js:publish-browser
         env:
           MAESTRO_API_KEY: ${{ secrets.MAESTRO_API_KEY }}
